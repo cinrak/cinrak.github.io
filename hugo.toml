@@ -1,0 +1,27 @@
+baseURL = ""
+locale = "en-us"
+title = "Blog"
+theme = "anubis2"
+
+[pagination]
+pagerSize = 5
+
+[params.author]
+name = "Blog"
+
+[params.anubis2]
+colortheme = "auto"
+enablerssicon = false
+
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "Posts"
+url = "/posts"
+weight = 1
+
+[markup.goldmark.renderer]
+unsafe = true # Render raw HTML such as figures in Markdown.

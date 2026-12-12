@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+  <channel>
+    <title>My Blog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent blog posts on My Blog</description>
+    
+    <generator>Hugo (https://gohugo.io)</generator>
+    
+    <language>en-us</language>
+    
+    <managingEditor></managingEditor>
+    
+    <webMaster></webMaster>
+    
+    
+    <atom:link href="http://localhost:1313/pages/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    <item>
+      <title></title>
+      <link>http://localhost:1313/pages/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 Z</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+      This is section &amp;amp;lsquo;about&amp;amp;rsquo;
+
+      </description>
+      <content:encoded>&lt;p&gt;This is section &amp;lsquo;about&amp;rsquo;&lt;/p&gt;
+</content:encoded>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/pages/about/</guid>
+    </item>
+    
+  </channel>
+</rss>
