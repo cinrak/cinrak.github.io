@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+  <channel>
+    <title>Blog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent blog posts on Blog</description>
+    
+    <generator>Hugo (https://gohugo.io)</generator>
+    
+    <language>fi-FI</language>
+    
+    <managingEditor></managingEditor>
+    
+    <webMaster></webMaster>
+    
+    <lastBuildDate>Wed, 23 Dec 2026 15:50:05 +0200</lastBuildDate>
+    
+    <atom:link href="http://localhost:1313/tags/homelab/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    <item>
+      <title>Using AI locally</title>
+      <link>http://localhost:1313/posts/localllms/</link>
+      <pubDate>Wed, 23 Dec 2026 15:50:05 +0200</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+      Hey
+
+      </description>
+      <content:encoded>&lt;p&gt;Hey&lt;/p&gt;
+</content:encoded>
+      
+      <category>AI</category>
+      
+      <category>LocalAI</category>
+      
+      <category>homelab</category>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/posts/localllms/</guid>
+    </item>
+    
+
+    <item>
+      <title>Hermes</title>
+      <link>http://localhost:1313/posts/hello-world/</link>
+      <pubDate>Thu, 10 Dec 2026 19:41:08 +0200</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+       ## Intro One of the most popular choice for an AI agent, at least right now, is Hermes. Instead of using the proprietary solutions of some of the big boys like Anthropic or OpenAI, Hermes offers you a shell for the agent which you just add onto. You&amp;amp;rsquo;re not locked into a specific provider or operating environment. No, you can do whatever the hell you&amp;amp;rsquo;d like and connect it to whatever provider you&amp;amp;rsquo;d wish. I&amp;amp;rsquo;m interested in using this from a local LLM standpoint, meaning I&amp;amp;rsquo;ll host the brains on my own hardware.
+
+      </description>
+      <content:encoded>&lt;h1 id=&#34;intro&#34; &gt;
+&lt;div&gt;
+    &lt;a href=&#34;#intro&#34;&gt;
+        ##
+    &lt;/a&gt;
+    Intro
+&lt;/div&gt;
+&lt;/h1&gt;
+&lt;p&gt;One of the most popular choice for an AI agent, at least right now, is &lt;a href=&#34;https://hermesagent.com&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Hermes&lt;/a&gt;. Instead of using the proprietary solutions of some of the big boys like Anthropic or OpenAI, Hermes offers you a shell for the agent which you just add onto. You&amp;rsquo;re not locked into a specific provider or operating environment. No, you can do whatever the hell you&amp;rsquo;d like and connect it to whatever provider you&amp;rsquo;d wish. I&amp;rsquo;m interested in using this from a local LLM standpoint, meaning I&amp;rsquo;ll host the brains on my own hardware.&lt;/p&gt;
+&lt;p&gt;Local LLM why yes and why no.
+Yes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;private&lt;/li&gt;
+&lt;li&gt;free - you pay for the hardware&lt;/li&gt;
+&lt;li&gt;unlimited tokens - no worrying about reaching your daily / weekly / monthly token limits&lt;/li&gt;
+&lt;li&gt;a lot of options&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;No:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;slower than the big boys&lt;/li&gt;
+&lt;li&gt;limited context windows&lt;/li&gt;
+&lt;li&gt;hardware is really expensive right now&lt;/li&gt;
+&lt;/ul&gt;
+</content:encoded>
+      
+      <category>homelab</category>
+      
+      <category>proxmox</category>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/posts/hello-world/</guid>
+    </item>
+    
+  </channel>
+</rss>

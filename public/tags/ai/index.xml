@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+  <channel>
+    <title>Blog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent blog posts on Blog</description>
+    
+    <generator>Hugo (https://gohugo.io)</generator>
+    
+    <language>fi-FI</language>
+    
+    <managingEditor></managingEditor>
+    
+    <webMaster></webMaster>
+    
+    <lastBuildDate>Wed, 23 Dec 2026 15:50:05 +0200</lastBuildDate>
+    
+    <atom:link href="http://localhost:1313/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    <item>
+      <title>Using AI locally</title>
+      <link>http://localhost:1313/posts/localllms/</link>
+      <pubDate>Wed, 23 Dec 2026 15:50:05 +0200</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+      Hey
+
+      </description>
+      <content:encoded>&lt;p&gt;Hey&lt;/p&gt;
+</content:encoded>
+      
+      <category>AI</category>
+      
+      <category>LocalAI</category>
+      
+      <category>homelab</category>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/posts/localllms/</guid>
+    </item>
+    
+  </channel>
+</rss>

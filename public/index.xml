@@ -8,14 +8,69 @@
     
     <generator>Hugo (https://gohugo.io)</generator>
     
-    <language>en-us</language>
+    <language>fi-FI</language>
     
     <managingEditor></managingEditor>
     
     <webMaster></webMaster>
     
+    <lastBuildDate>Wed, 23 Dec 2026 15:50:05 +0200</lastBuildDate>
     
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    <item>
+      <title>Using AI locally</title>
+      <link>http://localhost:1313/posts/localllms/</link>
+      <pubDate>Wed, 23 Dec 2026 15:50:05 +0200</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+      
+      </description>
+      <content:encoded></content:encoded>
+      
+      <category>AI</category>
+      
+      <category>LocalAI</category>
+      
+      <category>homelab</category>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/posts/localllms/</guid>
+    </item>
+    
+
+    <item>
+      <title>Starting Hermes</title>
+      <link>http://localhost:1313/posts/hermes/</link>
+      <pubDate>Thu, 10 Dec 2026 19:41:08 +0200</pubDate>
+      
+      <author></author>
+
+      
+      
+      
+      
+
+      <description>
+      
+      </description>
+      <content:encoded></content:encoded>
+      
+      <category>homelab</category>
+      
+      <category>proxmox</category>
+      
+      
+      <guid isPermaLink="true">http://localhost:1313/posts/hermes/</guid>
+    </item>
     
   </channel>
 </rss>
